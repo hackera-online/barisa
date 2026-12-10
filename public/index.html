@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>Barisa Tanning Studio – Соларно студио в София</title>
+<meta name="theme-color" content="#42251A">
+<meta name="description" content="Barisa Tanning Studio – соларно студио в София: вертикален и хоризонтален солариум, козметика за тен и безплатна консултация.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--p1:#fdeee1;--p2:#f9d5bb;--brown:#3b2416;--ink:#3b2416;--gold:#b8862b;--gold2:#f0cb7a;--red:#7a1418;--card:#fffaf5;--line:#d9b99d;--bg:#fff6ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--p1:#2a1b10;--p2:#1f140c;--ink:#f6e6d3;--card:#2b1c11;--line:#5a4129;--bg:#1c120b;--gold:#e0b050}}
+:root[data-theme="dark"]{--p1:#2a1b10;--p2:#1f140c;--ink:#f6e6d3;--card:#2b1c11;--line:#5a4129;--bg:#1c120b;--gold:#e0b050}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6;font-size:15px;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;text-transform:uppercase;letter-spacing:.02em;margin:0;line-height:1.1}
+h2{font-size:clamp(28px,4.2vw,44px)}a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}.c{text-align:center}
+.btn{display:inline-block;background:var(--brown);color:#fff6ee;padding:13px 30px;border-radius:40px;text-decoration:none;font-size:13px;text-transform:uppercase;letter-spacing:.07em;font-weight:500;border:0;cursor:pointer;font-family:inherit}
+.btn.o{background:transparent;color:var(--ink);border:1px solid var(--gold)}
+.btn.g{background:linear-gradient(135deg,#f0cb7a,#b8862b);color:#1c120b}
+.bg{background:linear-gradient(180deg,var(--p1),var(--p2))}
+section{padding:60px 0}
+/* top bar */
+header{position:sticky;top:0;z-index:30;background:#111;border-bottom:1px solid #3a2c12}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+header img{height:54px;display:block}
+nav{display:flex;gap:22px;font-size:14px}nav a{text-decoration:none;color:#ead7a6}nav a:hover{color:var(--gold2)}
+/* promo */
+.promo{position:relative;background:radial-gradient(circle at 25% 40%,#a82229,#6a0f14 70%);color:#fff;overflow:hidden}
+.slide{display:none;min-height:220px}.slide.on{display:block}
+.slide .w{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;padding-top:26px;padding-bottom:36px}
+.card-xmas{margin:auto;background:#f6ead3;color:#7a1418;border-radius:6px;padding:22px 26px;transform:rotate(-5deg);text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.4);max-width:230px}
+.card-xmas b{font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1;display:block}.card-xmas i{font-size:14px}
+.promo p{margin:0 0 14px;letter-spacing:.2em;font-weight:700;font-size:13px;text-transform:uppercase}
+.promo .btn{background:#fff6ee;color:#6a0f14;padding:10px 20px;font-weight:700}
+.dots{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:7px}.dots i{width:7px;height:7px;border-radius:50%;background:#fff6;display:block}.dots i.on{background:#fff}
+.star{position:absolute;color:#f0cb7a;font-size:22px}
+/* marquee */
+.mq{background:#f4b98f;color:#5a2d12;font-size:12px;overflow:hidden;white-space:nowrap;border-block:1px solid #e9a574}
+.mq div{display:inline-block;padding:7px 0;animation:mq 40s linear infinite}.mq span{margin:0 18px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(110deg,var(--p1) 40%,#f2b98d)}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;min-height:330px;padding-top:40px;padding-bottom:40px}
+.hero small{font-size:15px;display:block;max-width:340px}.hero h1{font-size:clamp(40px,7vw,78px);margin:12px 0 24px;font-weight:400}
+.sunart{aspect-ratio:1;max-width:340px;margin:auto;width:100%;border-radius:50%;background:radial-gradient(circle,#ffe9b0,#f0cb7a 45%,#d99a3a 75%,transparent 76%);display:flex;align-items:center;justify-content:center}
+.sunart svg{width:55%;fill:#7a4a14;opacity:.9}
+/* find */
+.pin{width:30px;height:30px;stroke:var(--ink);fill:none;stroke-width:1.5}
+.find{display:flex;max-width:440px;margin:24px auto 18px;border:1px solid var(--line);border-radius:40px;background:var(--card);overflow:hidden}
+.find input{flex:1;border:0;background:transparent;padding:14px 20px;font:inherit;color:inherit;min-width:0;outline:0}.find button{border-radius:0}
+.pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}.pills a{background:var(--brown);color:#fff6ee;border-radius:8px;padding:5px 14px;font-size:12px;text-decoration:none}
+/* service carousel */
+.lead{max-width:640px;margin:14px auto 30px;font-size:14px}
+.car{display:flex;gap:14px;overflow-x:auto;padding:6px 20px 14px;scroll-snap-type:x mandatory;scrollbar-width:none}.car::-webkit-scrollbar{display:none}
+.tile{flex:0 0 150px;height:210px;border-radius:12px 12px 8px 8px;scroll-snap-align:center;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:16px 10px;text-align:center;position:relative;overflow:hidden}
+.tile svg{position:absolute;top:22px;width:62px;fill:#fff;opacity:.35}
+.tile h3{font-size:22px;color:#fff}
+.t1{background:linear-gradient(160deg,#5a3a14,#d9a444)}.t2{background:linear-gradient(160deg,#7a2e1c,#e7894f)}.t3{background:linear-gradient(160deg,#a02a2a,#e95b4b)}.t4{background:linear-gradient(160deg,#274a63,#6bb4cc)}.t5{background:linear-gradient(160deg,#3b2416,#8a5a30)}.t6{background:linear-gradient(160deg,#6d5b8a,#c9a7d9)}
+/* tech */
+.tech{background:var(--bg)}.tech .three{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.eq{text-align:center}.eq .circ{width:130px;height:130px;margin:0 auto 14px;border-radius:50%;background:#bfe6ee;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.eq .circ svg{width:84%;margin-bottom:-4px}
+.chip{display:flex;gap:8px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:7px 10px;font-size:12px;margin-bottom:8px}
+.chip svg,.ck{width:16px;height:16px;flex:none;fill:var(--brown)}
+/* look */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.person{aspect-ratio:1;max-width:340px;margin:auto;width:100%;border-radius:50%;background:radial-gradient(circle at 40% 30%,#bfe6ee,#8fd0dd);position:relative;overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.person svg{width:70%;fill:#c98a52}
+.feat{border:1px solid var(--line);background:var(--card)}
+.feat div{display:flex;gap:14px;padding:18px;border-bottom:1px solid var(--line)}.feat div:last-child{border:0}
+.feat .ic{width:48px;height:48px;flex:none;border-radius:50%;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:22px}
+.feat b{display:block;font-size:13px;margin-bottom:2px}.feat span{font-size:12.5px}
+/* why */
+.why{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:34px}
+.why div{border:1px solid var(--line);border-top:0;background:var(--card);border-radius:0 0 12px 12px;padding:22px 10px;font-size:13px;position:relative}
+.why div:before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px;border:1px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0}
+.why .ck{display:block;margin:0 auto 8px;width:22px;height:22px;fill:#e08a3f}
+/* steps */
+.dark{background:var(--brown);color:#fff6ee}.dark h2{color:#fff6ee}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:34px;font-size:12.5px}
+.steps b{display:flex;width:42px;height:42px;margin:0 auto 10px;border-radius:50%;background:#fff6ee;color:var(--brown);align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:20px}
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.4fr;gap:30px}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-size:14px;list-style:none;display:flex;justify-content:space-between}summary:after{content:"+"}details[open] summary:after{content:"–"}details p{font-size:13px;margin:10px 0 0}
+/* products */
+.arch{aspect-ratio:3/4;max-width:300px;margin:auto;width:100%;border-radius:150px 150px 12px 12px;background:linear-gradient(170deg,#a8741f,#e7b765 55%,#7a4a14);display:flex;align-items:center;justify-content:center}.arch svg{width:40%;fill:#fff;opacity:.55}
+.badge{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold);font-weight:600;margin-bottom:6px}
+.gal{display:flex;gap:14px;overflow-x:auto;padding:30px 20px 4px;scrollbar-width:none}.gal div{flex:0 0 30%;min-width:210px;aspect-ratio:3/4;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff;text-align:center;padding:10px}
+.gal div:nth-child(1){background:linear-gradient(160deg,#a8741f,#f0cb7a)}.gal div:nth-child(2){background:linear-gradient(160deg,#2f7d92,#8fd0dd);aspect-ratio:3/3.6}.gal div:nth-child(3){background:linear-gradient(160deg,#7a2e1c,#e7894f)}
+.blog{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;text-align:left}
+.post{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}.post i{display:block;height:110px}.post div{padding:14px;font-size:13px}.post b{display:block;margin-bottom:4px}
+/* footer */
+.disc{background:var(--brown);color:#fff6ee;padding:28px 0;font-size:11.5px}.disc .w{display:flex;gap:18px;align-items:flex-start}
+.age{flex:none;width:76px;border:3px solid #fff6ee;border-radius:4px;text-align:center;font-weight:700;font-size:26px;line-height:1.1;padding:6px 2px}.age small{display:block;font-size:8px;letter-spacing:.05em}
+footer{background:#f4c9a5;color:#3b2416;padding:34px 0;font-size:12.5px}
+footer .w{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:20px}footer img{height:96px;display:block;margin-bottom:10px}
+footer b{display:block;margin-bottom:6px}footer a{display:block;text-decoration:none;margin:3px 0}
+@media(max-width:820px){nav{display:none}.hero .w,.two,.faq{grid-template-columns:1fr}.three,.blog{grid-template-columns:1fr!important}.why,.steps{grid-template-columns:1fr 1fr}.slide .w{grid-template-columns:1fr;text-align:center}footer .w{grid-template-columns:1fr 1fr}.hero .sunart{max-width:240px}.tech .three{gap:28px}}
+.ss{position:relative;overflow:hidden;background:#7a1418}
+.sl{position:relative;display:none;min-height:clamp(330px,40vw,520px);overflow:hidden;align-items:center}.sl.on{display:flex}.sl>.w{position:relative;z-index:2;width:100%}
+.g2{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px}
+.s1{background:radial-gradient(circle at 25% 45%,#a82229,#6a0f14 72%);color:#fff}.s1 .g2{padding-block:26px}
+.env{width:min(100%,330px);margin:auto;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}.s1 .tx{text-align:center}
+.ex{letter-spacing:.22em;font-weight:700;text-transform:uppercase;font-size:clamp(14px,2vw,26px);margin:0 0 22px;line-height:1.7}
+.pill{display:inline-block;background:#fff6ee;color:#7a1418;font-weight:700;border-radius:30px;padding:12px 26px;text-decoration:none;text-transform:uppercase;font-size:14px}
+.s2{background:linear-gradient(180deg,#fff8ef,#f7cfa6 55%,#eaa66e);color:#3b2416}
+.art2{position:absolute;right:0;top:0;bottom:0;width:55%}.sunbig{position:absolute;right:14%;top:50%;transform:translateY(-50%);width:min(70%,380px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe9b0,#f0b04c 60%,#d9822e)}
+.pa1{position:absolute;right:0;bottom:-4%;width:36%;max-width:240px;height:70%;fill:#5a3320}.pa2{position:absolute;right:46%;bottom:-6%;width:22%;max-width:150px;height:46%;fill:#7a4a30;opacity:.85}
+.tx2{max-width:480px;padding-block:30px}.tx2 small{display:block;font-size:15px;max-width:340px}.tx2 .h1{font-size:clamp(38px,6.5vw,76px);margin:12px 0 22px;font-weight:400}
+.s3{background:linear-gradient(180deg,#2b6a3b,#6ea64f 58%);color:#fff}
+.pool{position:absolute;left:0;right:0;top:56%;bottom:9%;background:linear-gradient(180deg,#3cbfc6,#8fe3da)}.deck{position:absolute;left:0;right:0;bottom:0;height:9%;background:repeating-linear-gradient(100deg,#7b2f1b 0 90px,#9a432a 90px 94px)}
+.pl1{position:absolute;left:-2%;top:-8%;width:34%;height:80%;fill:#1f4d2c;opacity:.7}.pl2{position:absolute;left:34%;top:-12%;width:30%;height:70%;fill:#2d6a3c;opacity:.7;transform:scaleX(-1)}
+.lg3{width:min(100%,360px);margin:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.tx3{text-align:right;text-shadow:0 2px 12px rgba(0,0,0,.45)}.tx3 span{display:block;font-family:'Cormorant Garamond',serif;font-size:clamp(24px,4vw,48px);text-transform:uppercase;letter-spacing:.06em}.tx3 b{display:block;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(40px,7vw,88px);text-transform:uppercase;line-height:1}.tx3 em{font-style:normal;font-size:clamp(16px,2.4vw,30px)}
+.fn{position:absolute;left:18px;bottom:10px;z-index:3;font-size:11px;font-style:normal;color:#fff}
+.ar{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.75);color:#3b2416;font-size:26px;line-height:1;cursor:pointer}.ar.l{left:10px}.ar.r{right:10px}
+.dt{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);z-index:5;display:flex;gap:8px}.dt i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.55);border:1px solid rgba(60,36,22,.35);cursor:pointer}.dt i.on{background:#fff}
+@media(max-width:820px){.g2{grid-template-columns:1fr;text-align:center}.tx3{text-align:center}.env{width:min(70%,250px)}.art2{width:100%;opacity:.45}.tx2{text-align:center;margin:auto}.ar{display:none}.lg3{width:min(60%,240px)}.sl{min-height:400px}}
+.sl{min-height:0!important}.sl.on{display:block!important}.sl img{display:block;width:100%;height:auto;aspect-ratio:auto}.ss{background:transparent;max-width:1280px;margin:16px auto;border-radius:16px;box-shadow:0 10px 30px rgba(60,36,22,.25)}@media(max-width:820px){.ss{margin:10px;border-radius:12px}}
+header{position:relative!important;background:linear-gradient(180deg,#4a2e1c,#3b2416)!important;border-bottom:3px solid #b8862b!important}
+header .w.hd{display:flex;flex-direction:column;align-items:center;height:auto;gap:4px;padding-block:14px 12px}
+header .lgo{display:block;line-height:0}header .lgo img{height:clamp(110px,16vw,170px);width:auto}.br{display:none!important}.gd{display:block!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .br{display:none!important}:root:not([data-theme="light"]) .gd{display:block!important}}
+:root[data-theme="dark"] .br{display:none!important}:root[data-theme="dark"] .gd{display:block!important}
+.nv{display:flex;align-items:center;gap:26px;flex-wrap:wrap;justify-content:center}
+header nav a{color:#f3e3bf!important}header nav a:hover{color:#f0cb7a!important}
+html{scroll-padding-top:12px!important}
+.ss{max-width:none!important;margin:0!important;border-radius:0!important;box-shadow:none!important}
+.sl img{aspect-ratio:2.4/1!important;max-height:720px;object-fit:cover;width:100%}
+@media(max-width:820px){.ss{margin:0!important}header .lgo img{height:110px}}
+/*DS*/
+.car{display:flex;flex-wrap:wrap;justify-content:center;overflow:visible;max-width:1080px;margin:0 auto;padding:6px 20px 14px;gap:16px}
+.tile{flex:1 1 200px;max-width:240px;height:240px;padding:18px 12px}
+.tile h3{font-size:21px;line-height:1.15;overflow-wrap:break-word;hyphens:auto}
+.tile svg{position:absolute;top:30px;left:50%;transform:translateX(-50%);width:64px;height:64px;opacity:.4}
+.tile svg[viewBox]{width:96px;height:48px;top:40px}
+@media(max-width:820px){.car{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;max-width:none;margin:0}.tile{flex:0 0 190px;max-width:none;height:230px}}
+:root{--p1:#FFF1E8;--p2:#F8D2B3;--brown:#42251A;--ink:#42251A;--gold:#EF591C;--gold2:#EF591C;--card:#fff;--line:#e3c3a8;--bg:#fff}
+body{font-family:'DM Sans','Manrope',system-ui,sans-serif;font-size:16px;line-height:1.6}
+h1,h2,h3,.step span,.badge{font-family:'Aboreto','Cormorant Garamond',Georgia,serif!important;font-weight:400!important;letter-spacing:.02em}
+h2{font-size:clamp(30px,4.4vw,50px)}h3{font-size:clamp(20px,2.4vw,30px)}
+section{padding:50px 0}
+.btn{background:#42251A;color:#fff;border:1px solid #42251A;border-radius:50px;padding:14px 40px;font-size:16px;font-weight:400;letter-spacing:.08em;transition:color .3s ease,opacity .3s ease,background .3s ease}
+.btn:hover{color:#EF591C;opacity:.9}
+.btn.o{background:transparent;color:#42251A}.btn.o:hover{background:#42251A;color:#fff;opacity:1}
+.bg{background:linear-gradient(180deg,#FFF1E8,#F8D2B3)}
+.mq{background:#EB5B25;color:#fff;border:0;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+.dark,.disc{background:#42251A}footer{background:#42251A;color:#f6e6d3;border-top:3px solid #EB5B25;padding:46px 0 26px}
+footer .w{align-items:start;gap:28px}footer img{height:130px;width:auto;margin-bottom:14px}
+footer p{line-height:1.6}
+footer b{font-family:'Aboreto','Cormorant Garamond',Georgia,serif;font-weight:400;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px;padding-bottom:8px;color:#F0CB7A;border-bottom:1px solid rgba(240,203,122,.3)}
+footer a{font-size:14px;margin:7px 0;color:#f6e6d3;transition:color .3s ease}footer a:hover{color:#F0CB7A}
+footer>p.c{border-top:1px solid rgba(246,230,211,.2);padding-top:18px;margin-top:34px!important;letter-spacing:.04em}
+.feat{border-radius:10px;overflow:hidden;border-color:#e3c3a8}.why div{border-radius:0 0 10px 10px}.why div:before{border-radius:10px 10px 0 0}.step,.post,.chip,.rev blockquote,details{border-radius:10px}.tile{border-radius:10px}
+.why .ck{fill:#EB5B25}.feat .ic{border-color:#EF591C;color:#EF591C}.chip svg,.ck{fill:#42251A}
+.t1{background:linear-gradient(160deg,#42251A,#623A2D)}.t2{background:linear-gradient(160deg,#EB5B25,#F8A66B)}.t3{background:linear-gradient(160deg,#623A2D,#EF591C)}.t4{background:linear-gradient(160deg,#42251A,#9a5a3a)}.t5{background:linear-gradient(160deg,#F8D2B3,#FFDBBC);color:#42251A}.t5 h3{color:#42251A}.t5 svg{fill:#42251A}.t6{background:linear-gradient(160deg,#EB5B25,#42251A)}
+header{position:sticky!important;top:0;z-index:40;background:#42251A!important;border-bottom:3px solid #EB5B25!important}
+header nav a{color:#fff!important;text-transform:uppercase;font-size:13px;letter-spacing:.1em;transition:color .3s ease}header nav a:hover{color:#EF591C!important}
+header .hd{transition:all .3s ease}header.sm .w.hd{flex-direction:row;justify-content:space-between;padding-block:6px}header.sm .lgo img{height:54px}header.sm .nv{gap:18px}
+details summary{font-weight:500}
+@media(max-width:820px){section{padding:40px 0}header.sm .w.hd{justify-content:center}}
+/* header върху банера */
+header{position:fixed!important;top:0;left:0;right:0;z-index:40;background:transparent!important;border-bottom:3px solid transparent!important;padding-top:env(safe-area-inset-top,0px);pointer-events:none;transition:background .3s ease,border-color .3s ease}
+header .w.hd{max-width:1320px;flex-direction:row;align-items:flex-start;justify-content:space-between;padding:12px 24px 0;gap:20px}
+header .lgo,header .nv{pointer-events:auto}
+header .lgo img{height:clamp(72px,7.5vw,104px);filter:drop-shadow(0 2px 8px rgba(0,0,0,.45))}
+header .nv{margin-top:24px;background:#42251A;border-radius:50px;padding:0 34px;box-shadow:0 6px 20px rgba(0,0,0,.25);flex-wrap:nowrap}
+header nav{display:flex;align-items:center;gap:34px;height:54px}
+header nav a{font-family:'Aboreto','DM Sans',sans-serif;font-size:14px;letter-spacing:.08em}
+header.sm{background:#42251A!important;border-bottom-color:#EB5B25!important}
+header.sm .w.hd{align-items:center;padding-block:6px}
+header.sm .lgo img{height:54px;filter:none}
+header.sm .nv{margin-top:0;background:transparent;box-shadow:none;padding:0}
+header.sm nav{gap:28px;height:auto}
+html{scroll-padding-top:76px!important}
+.burger{display:none}
+@media(max-width:820px){
+header{position:sticky!important;background:#42251A!important;border-bottom:3px solid #EB5B25!important;pointer-events:auto}
+header .w.hd,header.sm .w.hd{flex-direction:row;align-items:center;justify-content:space-between;padding:6px 14px}
+header .lgo img,header.sm .lgo img{height:56px;filter:none}
+.burger{display:flex;flex-direction:column;justify-content:center;gap:5px;width:46px;height:46px;padding:0 11px;background:transparent;border:1px solid rgba(240,203,122,.5);border-radius:12px;cursor:pointer;pointer-events:auto}
+.burger i{display:block;height:2px;background:#F0CB7A;border-radius:2px;transition:transform .25s ease,opacity .25s ease}
+header.open .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+header.open .burger i:nth-child(2){opacity:0}
+header.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+header .nv,header.sm .nv{display:none;position:absolute;top:100%;left:0;right:0;margin:0;padding:6px 14px 14px;background:#42251A;border-radius:0;border-bottom:3px solid #EB5B25;box-shadow:0 14px 24px rgba(0,0,0,.3)}
+header.open .nv{display:block}
+header nav,header.sm nav{display:flex;flex-direction:column;align-items:stretch;gap:0;height:auto}
+header nav a{padding:14px 4px;border-top:1px solid rgba(246,230,211,.18);font-size:14px}
+header nav a:first-child{border-top:0}
+html{scroll-padding-top:72px!important}
+footer{padding:36px 0 22px}
+footer .w{gap:24px 18px}
+footer .w>div:first-child{grid-column:1/-1;text-align:center}
+footer img{height:110px;margin:0 auto 12px}
+footer b{font-size:13px}
+}
+.tile.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.tile.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(66,37,26,0) 40%,rgba(66,37,26,.9) 100%)}
+.tile.ph h3{position:relative;z-index:2;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+/* photos & device polish */
+.tile.ph img{background:#42251A}
+.eq .circ{display:none}
+.eq .pic{display:block;width:100%;max-width:340px;aspect-ratio:4/3;object-fit:cover;border-radius:14px;margin:0 auto 16px;box-shadow:0 10px 24px rgba(66,37,26,.18)}
+.side{display:block;width:100%;max-width:460px;aspect-ratio:1;object-fit:cover;border-radius:14px;margin:auto;box-shadow:0 10px 26px rgba(66,37,26,.2)}
+.arch{overflow:hidden;box-shadow:0 12px 30px rgba(66,37,26,.22)}.arch img{display:block;width:100%;height:100%;object-fit:cover}
+.gal div{padding:0;overflow:hidden;background:#42251A}.gal div img{display:block;width:100%;height:100%;object-fit:cover}
+.post i{overflow:hidden;background:#42251A}.post i img{display:block;width:100%;height:100%;object-fit:cover}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img{max-width:100%}
+.dt i{position:relative}.dt i:after{content:"";position:absolute;inset:-12px}
+.btn,.burger,.ar,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media(max-width:820px){.eq .pic{max-width:420px}.side{max-width:420px}.arch{max-width:280px}.gal div{flex-basis:70%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mq div{animation:none}}
+
+@media(max-width:820px){.tile h3{font-size:18px;letter-spacing:0;hyphens:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="sun" viewBox="0 0 64 64"><circle cx="32" cy="32" r="12"/><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M32 4v8M32 52v8M4 32h8M52 32h8M12 12l6 6M46 46l6 6M12 52l6-6M46 18l6-6" fill="none"/></g></symbol>
+<symbol id="palm" viewBox="0 0 64 64"><path d="M30 62c1-18 2-28 4-36l3 1c-2 8-3 20-3 35z"/><path d="M33 26C22 14 10 18 6 26c10-6 18-2 27 0zM35 25c4-12 16-16 24-10-10 0-17 4-24 10zM34 25c-6-8-4-18 2-22 0 10 0 14-2 22zM34 26c10-3 20 3 24 12-8-6-16-9-24-12zM33 27c-9 2-15 10-14 18 4-8 8-13 14-18z"/></symbol>
+<symbol id="ck" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1.5 14.5L6 12l1.5-1.5 3 3 6-6L18 9z"/></symbol>
+<symbol id="bed" viewBox="0 0 120 60"><rect x="6" y="14" width="108" height="16" rx="8"/><rect x="2" y="34" width="116" height="14" rx="7" opacity=".7"/><rect x="10" y="48" width="8" height="10"/><rect x="102" y="48" width="8" height="10"/></symbol>
+</defs></svg>
+
+<header><div class="w hd"><a class="lgo" href="#top" aria-label="Barisa Tanning Studio"><img class="br" data-lb alt="Barisa Tanning Studio"><img class="gd" data-l alt=""></a>
+<button class="burger" id="bg" type="button" aria-label="Меню" aria-expanded="false"><i></i><i></i><i></i></button><div class="nv"><nav><a href="#uslugi">Услуги</a><a href="#za-nas">За нас</a><a href="#purvo">Първо посещение</a><a href="#vuprosi">Въпроси</a><a href="#kontakti">Контакти</a></nav></div></div></header>
+
+<div class="ss" id="top">
+<div class="sl on"><a href="#kontakti"><img alt="Перфектна форма – резултати, които се виждат всеки ден. Започни сега" src="assets/banner-1.webp"></a></div>
+<div class="sl"><a href="#kontakti"><img alt="Коледа, доставена – ексклузивни оферти всеки ден през декември" src="assets/banner-2.webp"></a></div>
+<div class="sl"><a href="#purvo"><img alt="Нов си тук? Спести 25% при първа поръчка на пакет и лосион" src="assets/banner-3.webp"></a></div>
+<button class="ar l" id="pv" aria-label="Назад">‹</button><button class="ar r" id="nx" aria-label="Напред">›</button>
+<div class="dt"><i class="on"></i><i></i><i></i></div></div>
+<div class="mq"><div><span>• Нови клиенти? Попитайте за специалната оферта за първо посещение</span><span>• Безплатна консултация за вашия тип кожа</span><span>• Козметика за по-дълбок и дълготраен тен</span><span>• Нови клиенти? Попитайте за специалната оферта за първо посещение</span><span>• Безплатна консултация за вашия тип кожа</span><span>• Козметика за по-дълбок и дълготраен тен</span></div></div>
+
+
+
+<section class="bg c" id="uslugi" style="padding-top:20px"><div class="w"><h2>Професионален солариум и грижа за кожата</h2>
+<p class="lead">Barisa Tanning Studio е новото ви място за <b>безопасен тен</b>, козметика и консултация – с модерна техника и лично отношение.</p></div>
+<div class="car">
+<div class="tile t1 ph"><img alt="Вертикален солариум" data-ph="v"><h3>Вертикален солариум</h3></div>
+<div class="tile t2 ph"><img alt="Хоризонтален солариум" data-ph="h" style="object-position:58% 50%"><h3>Хоризонтален солариум</h3></div>
+<div class="tile t3 ph"><img alt="Ускорители за тен" data-ph="a" style="object-position:50% 55%"><h3>Ускорители за тен</h3></div>
+<div class="tile t4 ph"><img alt="Козметика и кремове" data-ph="c" style="object-position:62% 50%"><h3>Козметика и кремове</h3></div>
+<div class="tile t5 ph"><img alt="Консултация" data-ph="k" style="object-position:45% 50%"><h3>Консултация</h3></div>
+<div class="tile t6 ph"><img alt="Подаръчни карти" data-ph="g" style="object-position:35% 50%"><h3>Подаръчни карти</h3></div></div>
+<p class="c" style="margin:20px 0 0"><a class="btn" href="#kontakti">Запази час</a></p></section>
+
+<section class="tech c"><div class="w"><p style="margin:0;font-size:18px">Несравнимо изживяване с</p><h2>Модерна техника за тен и грижа</h2>
+<div class="three">
+<div class="eq"><img class="pic" data-ph="v" alt="Вертикален солариум" style="object-position:50% 25%"><div class="chip"><svg><use href="#ck"/></svg>Просторна, удобна кабина</div><div class="chip"><svg><use href="#ck"/></svg>Равномерен тен</div></div>
+<div class="eq"><img class="pic" data-ph="h" alt="Хоризонтален солариум" style="object-position:55% 50%"><div class="chip"><svg><use href="#ck"/></svg>Климатичен комфорт</div><div class="chip"><svg><use href="#ck"/></svg>Тих и спокоен режим</div></div>
+<div class="eq"><img class="pic" data-ph="c" alt="Студио Barisa" style="object-position:62% 50%"><div class="chip"><svg><use href="#ck"/></svg>Ергономичен дизайн</div><div class="chip"><svg><use href="#ck"/></svg>Хигиена след всеки клиент</div></div>
+</div></div></section>
+
+<section id="za-nas" style="padding-top:20px"><div class="w">
+<p style="margin:0;font-size:18px">Изглеждайте и се чувствайте прекрасно в</p><h2>Barisa Tanning Studio</h2>
+<p style="max-width:780px;font-size:13.5px">Barisa е <b>соларно студио в София</b>, създадено за хора, които искат <b>красив, равномерен тен</b> в луксозна атмосфера. Заповядайте при нас – с <b>внимание към кожата</b>, <b>достъпни цени</b> и лесно записване.</p>
+<div class="two" style="margin-top:34px;grid-template-columns:1fr;max-width:680px;margin-inline:auto"><div class="feat">
+<div><span class="ic">☀</span><p style="margin:0"><b>Отговорен тен – винаги</b><span>Подбираме режим според типа ви кожа и целите, спазвайки препоръчаните норми.</span></p></div>
+<div><span class="ic">✦</span><p style="margin:0"><b>Дом на новото</b><span>Модерна техника и козметика, достъпни за всеки.</span></p></div>
+<div><span class="ic">♡</span><p style="margin:0"><b>Лично отношение</b><span>Уютна среда, в която се чувствате спокойни и уверени.</span></p></div>
+<div><span class="ic">★</span><p style="margin:0"><b>Нов, луксозен салон</b><span>Златисти тонове и тропическа атмосфера от първия ден.</span></p></div></div></div></div></section>
+
+<section class="bg c"><div class="w"><p style="margin:0;font-size:12px">Твоят блясък, нашата грижа</p><h2>Защо да изберете Barisa?</h2>
+<div class="why"><div><svg class="ck"><use href="#ck"/></svg>Модерна техника</div><div><svg class="ck"><use href="#ck"/></svg>Професионално обслужване</div><div><svg class="ck"><use href="#ck"/></svg>Гъвкави цени</div><div><svg class="ck"><use href="#ck"/></svg>Удобна локация</div><div><svg class="ck"><use href="#ck"/></svg>Лесна резервация</div></div></div></section>
+
+<section id="purvo"><div class="w"><h2>Нови ли сте в Barisa?</h2>
+<p style="max-width:780px;font-size:13.5px">Започването е лесно. Независимо дали опитвате <b>отговорен солариум</b> за първи път, или искате да научите повече за козметиката, сме тук да ви насочим на всяка стъпка.</p>
+<div class="two" style="margin-top:30px"><div class="feat">
+<div><span class="ic">☀</span><p style="margin:0"><b>Солариум</b><span>Научете какво да очаквате от първата си сесия.</span></p></div>
+<div><span class="ic">✦</span><p style="margin:0"><b>Козметика за тен</b><span>Кремове и ускорители за по-дълбок и дълготраен резултат.</span></p></div>
+<div><span class="ic">♡</span><p style="margin:0"><b>Консултация</b><span>Определяме подходящия режим според вашата кожа.</span></p></div>
+<div><span class="ic">✓</span><p style="margin:0"><b>Хигиена</b><span>Кабините се почистват след всеки клиент.</span></p></div></div>
+<img class="side" data-ph="k" alt="Консултация в студиото" style="object-position:45% 50%"></div></div></section>
+
+<div class="mq" style="background:#f4b98f"><div><span>• Нови клиенти? Попитайте за специалната оферта за първо посещение</span><span>• Безплатна консултация за вашия тип кожа</span><span>• Козметика за по-дълбок и дълготраен тен</span><span>• Нови клиенти? Попитайте за специалната оферта за първо посещение</span><span>• Безплатна консултация за вашия тип кожа</span><span>• Козметика за по-дълбок и дълготраен тен</span></div></div>
+<section class="dark c"><div class="w"><h2>Тен и грижа – лесно</h2><p style="font-size:13px;margin-top:10px">Да изглеждате прекрасно не трябва да е трудно. С бърз процес ви помагаме да получите блясъка, който заслужавате.</p>
+<div class="steps"><div><b>01</b>Изберете услуга и запазете час онлайн или по телефона</div><div><b>02</b>Елате в студиото – ще ви посрещнем</div><div><b>03</b>Говорете с нашия консултант за режима си</div><div><b>04</b>Насладете се на сесията в личната си кабина</div><div><b>05</b>Излезте уверени и сияйни</div></div></div></section>
+
+<section id="vuprosi"><div class="w faq"><h2>Често задавани въпроси</h2><div>
+<details open><summary>Колко години трябва да съм, за да ползвам солариум?</summary><p>Солариумът е само за пълнолетни – необходими са 18 навършени години.</p></details>
+<details><summary>Трябва ли да нося документ за самоличност?</summary><p>Може да ви бъде поискан, затова носете такъв при първото посещение.</p></details>
+<details><summary>Как да запазя час?</summary><p>Обадете се или ни пишете – контактите са най-долу на страницата.</p></details>
+<details><summary>Колко сесии са ми нужни за тен?</summary><p>Зависи от типа кожа – консултантът ще ви препоръча режим.</p></details>
+<details><summary>Мога ли да ползвам собствена козметика?</summary><p>Да, но препоръчваме специализирана козметика за солариум.</p></details>
+<details><summary>Колко струва сесия?</summary><p>Свържете се с нас за актуалните цени и оферти.</p></details>
+</div></div></section>
+
+<section class="bg"><div class="w two"><div class="arch"><img data-ph="a" alt="Козметика за тен" style="object-position:50% 50%"></div>
+<div><div class="badge">Премиум козметика</div><h2>Получете перфектен дълбок тен с качествена козметика</h2><p style="font-size:13px;margin:14px 0 20px">Нашият избор от кремове и ускорители за солариум съчетава бронзиращи съставки с подхранване и хидратация. Подсилете блясъка си и го задръжте по-дълго.</p><a class="btn" href="#kontakti">Виж козметиката</a></div></div>
+<div class="gal"><div><img data-ph="g" alt="Подаръчна кутия в студиото"></div><div><img data-ph="c" alt="Козметика и кабина"></div><div><img data-ph="h" alt="Хоризонтален солариум"></div></div></section>
+
+<section class="c"><div class="w"><h2>От блога на Barisa</h2>
+<div class="blog"><div class="post"><i><img data-ph="k" alt=""></i><div><b>Как да подготвим кожата за солариум</b>Малки съвети преди първата сесия.</div></div>
+<div class="post"><i><img data-ph="a" alt=""></i><div><b>Как да задържим тена по-дълго</b>Хидратация и правилна козметика.</div></div>
+<div class="post"><i><img data-ph="v" alt=""></i><div><b>Отговорен тен: какво да знаем</b>Основните правила за безопасен тен.</div></div></div></div></section>
+
+<div class="disc"><div class="w"><div class="age">18<small>ВЪЗРАСТОВО ОГРАНИЧЕНИЕ</small></div><div><b style="font-size:14px;letter-spacing:.1em">ВАЖНО</b><p style="margin:6px 0 0">Трябва да сте на 18 или повече години, за да ползвате солариум. Лица под 18 години нямат достъп до солариума в студиото.</p></div></div></div>
+<footer id="kontakti"><div class="w"><div><img data-l alt="Barisa Tanning Studio"><p style="margin:0">Соларно студио в София – безопасен тен и грижа за кожата.</p></div>
+<div><b>Услуги</b><a href="#uslugi">Вертикален солариум</a><a href="#uslugi">Хоризонтален солариум</a><a href="#uslugi">Козметика</a></div>
+<div><b>Оферти</b><a href="#top">Оферти</a><a href="#uslugi">Подаръчни карти</a></div>
+<div><b>Контакти</b><a href="https://www.google.com/maps/search/?api=1&query=Barisa+Tanning+Studio+Sofia" target="_blank" rel="noopener">кв. Монастирски ливади, София</a><a href="#">Телефон: добавете номер</a><a href="#">Работно време: добавете</a></div>
+<div><b>Студио</b><a href="#za-nas">За нас</a><a href="#vuprosi">Въпроси</a><a href="#purvo">Първо посещение</a></div></div>
+<p class="c" style="margin:24px 0 0;font-size:11.5px">© 2026 Barisa Tanning Studio · Всички права запазени</p></footer>
+
+<script>
+const PH={v:"assets/vertical-solarium.jpg",h:"assets/horizontal-solarium.jpg",a:"assets/tan-accelerators.jpg",c:"assets/cosmetics.jpg",k:"assets/consultation.jpg",g:"assets/gift-cards.jpg"};document.querySelectorAll("img[data-ph]").forEach(i=>{i.src=PH[i.dataset.ph]});
+const LOGO="assets/logo-gold.png";
+document.querySelectorAll('img[data-l]').forEach(i=>i.src=LOGO);const LOGOB="assets/logo-brown.png";document.querySelectorAll('img[data-lb]').forEach(i=>i.src=LOGOB);
+const S=[...document.querySelectorAll('.sl')],D=[...document.querySelectorAll('.dt i')],SS=document.querySelector('.ss');let k=0,tm,x0=0;
+function show(n){S[k].classList.remove('on');D[k].classList.remove('on');k=(n+S.length)%S.length;S[k].classList.add('on');D[k].classList.add('on')}
+function auto(){clearInterval(tm);tm=setInterval(()=>show(k+1),5500)}
+document.getElementById('pv').onclick=()=>{show(k-1);auto()};document.getElementById('nx').onclick=()=>{show(k+1);auto()};
+D.forEach((d,i)=>d.onclick=()=>{show(i);auto()});
+SS.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+SS.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40){show(k+(d<0?1:-1));auto()}});
+auto();
+window.addEventListener("scroll",()=>document.querySelector("header").classList.toggle("sm",scrollY>140),{passive:true});
+(function(){const h=document.querySelector('header'),b=document.getElementById('bg');function t(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}b.addEventListener('click',()=>t(!h.classList.contains('open')));h.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>t(false)));document.addEventListener('click',e=>{if(!h.contains(e.target))t(false)})})();
+function go(e){e.preventDefault();const f=document.getElementById('from').value.trim();
+window.open('https://www.google.com/maps/dir/?api=1&destination=Barisa+Tanning+Studio+Sofia'+(f?'&origin='+encodeURIComponent(f):''),'_blank')}
+</script>
+</body></html>
